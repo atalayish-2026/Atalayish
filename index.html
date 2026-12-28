@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atalayish Studio</title>
+<meta name="claude:search" content="English practice site for Bachillerato students with grammar rephrasing, vocabulary, irregular verbs, a reading, narrative writing and three revision games. Explanations are in Spanish, on illustrated pastel cards.">
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%235279AA' d='M7 4h4v4h3V4h4v4h3V4h4v9l-3 2 2 15H11l2-15-6-2z'/></svg>">
+</head>
+<body>
+<header><a href="#home"><svg width="40" height="40" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M7 3h4v4h3V3h4v4h3V3h4v9l-4 3 2 14H9l2-14-4-3zM14 22v7h4v-7a2 2 0 0 0-4 0z" fill-rule="evenodd"/></svg><span><b>Atalayish Studio</b><small>English beyond the classroom.</small></span></a></header>
+<main id="app" tabindex="-1"><noscript>Activa JavaScript para usar esta web.</noscript></main>
+<nav class="bottom" aria-label="Main"><a href="#home">Home</a><a href="#games">Games</a><a href="#progress">My progress</a></nav>
+<script src="data/unidad1.js"></script>
+<script src="data/unidad2.js"></script>
+<script src="data/unidad3.js"></script>
+<script src="data/verbos.js"></script>
+<script src="js/base.js"></script>
+<script src="js/diseno.js"></script>
+<script src="js/secciones.js"></script>
+<script src="js/juegos.js"></script>
+<script>
+document.querySelectorAll('nav.bottom a').forEach(a=>a.prepend(el('span',{html:ICONOS[{'#home':'home','#games':'games','#progress':'progress'}[a.hash]]})));
+route()</script>
+</body>
+</html>
